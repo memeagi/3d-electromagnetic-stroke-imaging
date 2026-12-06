@@ -1,0 +1,2 @@
+UNet3D PASS (1, 1, 32, 32, 32) one optimization step and inference
+Classifier3D PASS (1, 3) one optimization step and inference
